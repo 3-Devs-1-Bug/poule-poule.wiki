@@ -10,8 +10,8 @@
 
 ## Back
 
-- .NET core.
-- SQL server (Stephen knows).
+- .NET core 3.0
+- SQL server
 - Entity framework (ORM).
 
 ## Deployment
@@ -20,8 +20,8 @@
 
 ## Front <> Back communication
 
-- Web sockets
-- REST API
+- Web sockets (SignalR)
+- REST API (.net)
 
 ## Design
 
