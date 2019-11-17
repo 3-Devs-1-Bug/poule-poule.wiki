@@ -22,3 +22,7 @@
 
 - Web sockets
 - REST API
+
+## Design
+
+- Figma
