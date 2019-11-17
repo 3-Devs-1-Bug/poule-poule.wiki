@@ -9,4 +9,14 @@
 ## Back
 
 - .NET core.
-- SQL server.
+- SQL server (Stephen knows).
+- Entity framework (ORM).
+
+## Deployment
+
+- Azure (Front, back, database)
+
+## Front <> Back communication
+
+- Web sockets
+- REST API
