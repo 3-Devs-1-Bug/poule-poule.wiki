@@ -4,6 +4,7 @@
 - Single page application.
 - Progressive web app.
 - Custom styles (no external library).
+- Sass.
 - React Testing Library.
 - Redux (if needed).
 
