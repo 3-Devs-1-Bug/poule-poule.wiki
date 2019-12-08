@@ -23,15 +23,15 @@ TLDR:
 
 | Type                   | Cancels | Cancelled by | Amount |
 | ---------------------- | ------- | ------------ | -------|
-| Egg                    |         | Hen, Farmer  |
-| Hen                    | Egg     | Fox, Fox disguised as a hen |
-| Fox                    | Hen     | Dog          |
-| Ostrich egg            |         | Farmer       |
-| Dog                    | Fox     |              |
-| Fox disguised as a hen | Hen     |              |
-| Cock                   |         |              |1|
-| Farmer                 | Eggs    |              |1|
-| Worm                   | Hen     |              |
+| Egg                    |         | Hen, Farmer  | 15 |
+| Hen                    | Egg     | Fox, Fox disguised as a hen | 10 |
+| Fox                    | Hen     | Dog          | 10 |
+| Ostrich egg            |         | Farmer       | 2 |
+| Dog                    | Fox     |              | 2 |
+| Fox disguised as a hen | Hen     |              | 2 |
+| Cock                   |         |              | 1 |
+| Farmer                 | Eggs    |              | 1 |
+| Worm                   | Hen     |              | 2 |
 
 ### Egg
 When there are 5 or more "active" eggs in the pile the first player to "hit" wins the round.
