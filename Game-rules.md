@@ -23,11 +23,12 @@ TLDR:
 
 | Type                   | Cancels | Cancelled by | Amount |
 | ---------------------- | ------- | ------------ | -------|
-| Egg                    |         | Hen, Farmer  | 15 |
+| Egg                    |         | Hen, Farmer  | 19 |
 | Hen                    | Egg     | Fox, Fox disguised as a hen | 10 |
 | Fox                    | Hen     | Dog          | 10 |
 | Ostrich egg            |         | Farmer       | 2 |
 | Dog                    | Fox     |              | 2 |
+| Duck                   |         |              | 2 |
 | Fox disguised as a hen | Hen     |              | 2 |
 | Cock                   |         |              | 1 |
 | Farmer                 | Eggs    |              | 1 |
@@ -55,7 +56,11 @@ Same as the *fox* but cannot be chased off by the *dog*.
 When this card is revealed, the first player to "hit" and to announce the exact number of "active" eggs wins the round.
 
 ### Farmer
-Picks up every "active" *eggs* from the pile
+Picks up every "active" *eggs* from the pile.
 
 ### Worm
 Distracts the next *hen* so that it does not sit on an egg.
+
+### Duck
+
+Does nothing.
