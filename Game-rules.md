@@ -34,16 +34,16 @@ TLDR:
 | Worm                   | Hen     |              |
 
 ### Egg
-When there are 5 or more "active" eggs in the "stack" the first player to "hit" wins the round.
+When there are 5 or more "active" eggs in the pile the first player to "hit" wins the round.
 
 ### Hen
-If there is at least one "active" egg in the stack (and no active *worm*), the hen broods an egg and removes it from the "active" eggs count.
+If there is at least one "active" egg in the pile (and no active *worm*), the hen sits on an egg and removes it from the "active" eggs count.
 
 ### Fox
 If there is at least one "active" hen, the fox hunts it.
 
 ### Ostrich egg
-Counts as 2 *eggs* in the stack and cannot be brooded by the hen.
+Counts as 2 *eggs* in the pile and cannot be sat on by the hen.
 
 ### Dog
 Chase off an active *fox*.
@@ -55,7 +55,7 @@ Same as the *fox* but cannot be chased off by the *dog*.
 When this card is revealed, the first player to "hit" and to announce the exact number of "active" eggs wins the round.
 
 ### Farmer
-Picks up every "active" *eggs* from the stack
+Picks up every "active" *eggs* from the pile
 
 ### Worm
-Distracts the next *hen* so that it does not brood an egg.
+Distracts the next *hen* so that it does not sit on an egg.
