@@ -1,6 +1,6 @@
 Questions:
-- What happens if you hit the pile at the wrong moment?
-- What happens if you announce the wrong amount when the cock card is drawn?
+- What happens if you hit the pile at the wrong moment?  The round ends and the player loses 1 point
+- What happens if you announce the wrong amount when the cock card is drawn? The round ends and the player loses 1 point
 
 ## General
 
@@ -9,6 +9,7 @@ A round ends when:
 - A player hits a pile when the cock card on top.
 
 A game ends when a player has won a predetermined number of rounds (usually 3).
+A player can be eliminated from the game if his score reaches -3.
 
 The deck is shuffled before starting each round.
 
