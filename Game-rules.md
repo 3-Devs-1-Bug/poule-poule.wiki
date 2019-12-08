@@ -42,7 +42,7 @@ If there is at least one "active" egg in the stack (and no active *worm*), the h
 If there is at least one "active" hen, the fox hunts it.
 
 ### Ostrich egg
-Counts as 3 *eggs* in the stack and cannot be brooded by the hen.
+Counts as 2 *eggs* in the stack and cannot be brooded by the hen.
 
 ### Dog
 Chase off an active *fox*.
