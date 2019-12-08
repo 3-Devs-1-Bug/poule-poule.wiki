@@ -28,8 +28,8 @@ TLDR:
 | Ostrich egg            |         | Farmer       |
 | Dog                    | Fox     |              |
 | Fox disguised as a hen | Hen     |              |
-| Cock                   |         |              |
-| Farmer                 | Eggs    |              |
+| Cock                   |         |              |1|
+| Farmer                 | Eggs    |              |1|
 | Worm                   | Hen     |              |
 
 ### Egg
