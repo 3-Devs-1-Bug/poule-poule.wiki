@@ -1,18 +1,27 @@
+Questions:
+- What happens if you hit the pile at the wrong moment?
+- What happens if you announce the wrong amount when the cock card is drawn?
 
-Amount of card
+## General
 
-- Egg cards: ?
-- Hen cards: ?
-- Fox cards; ?
+A round ends when:
+- A player hits a pile with an egg count of 5.
+- A player hits a pile when the cock card on top.
 
-What happens when the card deck is empty ?
+A game ends when a player has won a predetermined number of rounds (usually 3).
+
+The deck is shuffled before starting each round.
+
+There are 55 cards total.
+
+2-8 players
 
 ## Card types
 
 TLDR:
 
-| Type                   | Cancels | Cancelled by |
-| ---------------------- | ------- | ------------ |
+| Type                   | Cancels | Cancelled by | Amount |
+| ---------------------- | ------- | ------------ | -------|
 | Egg                    |         | Hen, Farmer  |
 | Hen                    | Egg     | Fox, Fox disguised as a hen |
 | Fox                    | Hen     | Dog          |
@@ -36,7 +45,7 @@ If there is at least one "active" hen, the fox hunts it.
 Counts as 3 *eggs* in the stack and cannot be brooded by the hen.
 
 ### Dog
-Chase an active *fox* off.
+Chase off an active *fox*.
 
 ### Fox disguised as a hen
 Same as the *fox* but cannot be chased off by the *dog*.
