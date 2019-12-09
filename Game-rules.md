@@ -4,9 +4,11 @@ Questions:
 
 ## General
 
-A round ends when:
-- A player hits a pile with an egg count of 5.
-- A player hits a pile when the cock card on top.
+A round ends when a player hits the pile.
+
+Once the pile is hit, a point in earned if one of these conditions are met:
+- The egg count is 5.
+- The cock card is on top, and the player can give the correct egg count.
 
 A game ends when a player has won a predetermined number of rounds (usually 3).
 A player can be eliminated from the game if his score reaches -3.
